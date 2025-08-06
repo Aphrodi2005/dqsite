@@ -1,0 +1,260 @@
+
+.about-hero {
+    background-color: #ffffff;
+    padding: 80px 0;
+}
+
+.about-hero-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-hero-left {
+    flex: 1;
+}
+
+.about-hero-title {
+    font-size: 42px;
+    color: #003366;
+    font-weight: 700;
+    line-height: 0.95;
+    margin: 0;
+}
+
+.about-hero-divider {
+    width: 50px;
+    height: 3px;
+    background-color: #003366;
+    margin: 20px 0;
+}
+
+.about-hero-text {
+    font-size: 18px;
+    color: #003366;
+    line-height: 1.55;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.about-hero-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #00aeef;
+    color: #003366;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.about-hero-button:hover {
+    background-color: #0095c9;
+}
+
+.about-hero-right {
+    flex: 1;
+}
+
+.about-hero-right img {
+    max-width: 100%;
+    height: auto;
+}
+
+.why-us-section { 
+    padding: 60px 0 90px 0; 
+}
+
+.why-us-list { 
+    
+    margin: 0 auto; 
+}
+
+.why-us-item { 
+    display: flex; 
+    position: relative; 
+    padding-bottom: 80px; 
+}
+.why-us-item:last-child {
+    padding-bottom: 0; 
+}
+
+.why-us-number-wrapper { 
+    margin-right: 40px;
+    position: relative; 
+    z-index: 2;
+}
+
+.why-us-circle {
+    width: 40px; 
+    height: 40px; 
+    background-color: #00aced;
+    border-radius: 50%;
+    flex-shrink: 0;
+    
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.why-us-line {
+    position: absolute;
+    top: 20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 150%;
+    background-color: #48729e;
+    z-index: -1; 
+}
+
+.why-us-item:last-child .why-us-line { 
+    display: none; 
+}
+
+
+.why-us-item-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #003366;
+    margin-top: 5px; 
+    margin-bottom: 10px;
+}
+
+.why-us-item-description {
+    font-size: 16px;
+    font-weight: 500;
+    color: #003366;
+    line-height: 1.6;
+}
+
+.cert-section {
+    padding: 60px 0;
+}
+
+.cert-slider-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cert-slider-wrapper {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 1200px; 
+}
+
+.cert-slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.cert-slide.active {
+    opacity: 1;
+}
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px; 
+    align-items: center;
+    height: 100%;
+    padding: 0 10px; 
+}
+
+.cert-logo img {
+    max-width: 160px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+
+.cert-page-arrow {
+    background-color: rgb(232, 232, 232);
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    color: #333;
+    padding: 0;
+    line-height: 30px;
+    text-align: center;
+    margin: 0 20px; 
+}
+.cert-page-arrow:hover {
+    background-color: #dcdcdc;
+}
+
+
+.cert-slider-dots {
+    text-align: center;
+    margin-top: 20px;
+}
+.cert-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    margin: 0 5px;
+    cursor: pointer;
+}
+.cert-dot.active {
+    background-color: #003366;
+}
+
+.partners-section {
+    padding: 60px 0 90px 0;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+ 
+}
+
+.partner-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px; 
+    min-height: 120px;
+    position: relative;
+}
+
+
+.partner-item:not(:nth-child(4n)) {
+    border-right: 1px solid #003366;
+}
+
+
+.partner-item:not(:nth-last-child(-n+4)) {
+    border-bottom: 1px solid #003366;
+}
+
+.partner-item img {
+    max-width: 200px;
+    max-height: 100px;
+    height: auto;
+}
+.section-title {
+    text-align: center;
+    font-size: 42px;   
+    color: #003366;
+    font-weight: 700;   
+    margin-bottom: 90px;
+}

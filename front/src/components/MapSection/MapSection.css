@@ -1,0 +1,23 @@
+
+.map-section {
+    padding: 60px 0 90px 0;
+    background-color: #fff;
+}
+
+.map-title {
+    text-align: center;
+    font-size: 36px;
+    color: #003366;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.map-wrapper {
+    width: 100%;
+    height: 450px;
+    overflow: hidden; 
+}
+
+.map-wrapper iframe {
+    border: none; 
+}
